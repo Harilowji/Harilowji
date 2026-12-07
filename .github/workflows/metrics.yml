@@ -14,7 +14,7 @@ jobs:
       contents: write
     steps:
       - name: Stats
-        uses: lowlighter/metrics@latest
+        uses: lowlighter/metrics@v3
         with:
           token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
           filename: .github/assets/metrics-stats.svg
@@ -22,7 +22,7 @@ jobs:
           config_timezone: Asia/Ho_Chi_Minh
 
       - name: Repositories
-        uses: lowlighter/metrics@latest
+        uses: lowlighter/metrics@v3
         with:
           token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
           filename: .github/assets/metrics-repository.svg
@@ -32,7 +32,7 @@ jobs:
 
       - name: Activity
         if: ${{ secrets.METRICS_TOKEN != '' }}
-        uses: lowlighter/metrics@latest
+        uses: lowlighter/metrics@v3
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           filename: .github/assets/metrics-activity.svg

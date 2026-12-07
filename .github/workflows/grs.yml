@@ -2,7 +2,7 @@ name: GitHub Readme Stats
 
 on:
   schedule:
-    - cron: "0 * * * *"
+    - cron: "0 0 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -25,7 +25,11 @@ jobs:
 
       - name: Generate Activity Graph
         run: |
-          curl -sSL "https://github-act-graph.rodriaum.com/graph?username=${{ github.repository_owner }}&theme=high-contrast&hide_border=true&area=true&bg_color=0D1117&color=A855F7&line=7B2CBF&point=00B4D8" -o .github/assets/profile-activity-graph.svg || true
+          if curl -fsSL "https://github-act-graph.rodriaum.com/graph?username=${{ github.repository_owner }}&theme=high-contrast&hide_border=true&area=true&bg_color=0D1117&color=A855F7&line=7B2CBF&point=00B4D8" -o /tmp/activity-graph.svg && grep -qi "<svg" /tmp/activity-graph.svg; then
+            mv /tmp/activity-graph.svg .github/assets/profile-activity-graph.svg
+          else
+            echo "Warning: Activity graph fetch failed or returned non-SVG; keeping existing SVG."
+          fi
 
       - name: Commit cards
         run: |
