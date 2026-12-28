@@ -1,75 +1,257 @@
+<!-- ===================================================================== -->
+<!--  HARILOWJI (HẢI LỢI) — SOLO LEVELING (SUNG JIN-WOO) EDITION          -->
+<!-- Inspired by Andrew-Velox's Dark Anime Developer Dashboard Layout      -->
+<!-- ===================================================================== -->
+
 <div align="center">
-  <a href="https://github.com/Harilowji">
-    <img src=".github/assets/shadow_atomic_banner.gif" width="100%" alt="Harilowji Banner" />
+  <!-- === HERO BANNER (I AM ATOMIC - THE EMINENCE IN SHADOW WALLPAPER) === -->
+  <a target="_blank" href="https://github.com/Harilowji">
+    <img src=".github/assets/shadow_atomic_banner.gif" width="100%" alt="I Am Atomic - The Eminence in Shadow Wallpaper Banner" />
   </a>
+  <br />
+
+  <!-- === TOP DIVIDER === -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&height=2&color=7B2CBF" />
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&height=2&color=7B2CBF" />
+    <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=7B2CBF" width="100%" alt="divider" />
+  </picture>
+  <br />
+
+  <!-- === TYPING NAME (ANDREW-VELOX STYLE) === -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://readme-typing-svg.demolab.com?font=Geist+Mono&weight=700&size=36&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=700&lines=H%E1%BA%A3i+L%E1%BB%A3i+(Harilowji);%5BSYSTEM%5D+PLAYER%3A+SHADOW+MONARCH;ARISE+%E2%80%94+CODE+IN+THE+SHADOWS" />
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://readme-typing-svg.demolab.com?font=Geist+Mono&weight=700&size=36&duration=3000&pause=800&color=6B21A8&center=true&vCenter=true&width=700&lines=H%E1%BA%A3i+L%E1%BB%A3i+(Harilowji);%5BSYSTEM%5D+PLAYER%3A+SHADOW+MONARCH;ARISE+%E2%80%94+CODE+IN+THE+SHADOWS" />
+    <img src="https://readme-typing-svg.demolab.com?font=Geist+Mono&weight=700&size=36&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=700&lines=H%E1%BA%A3i+L%E1%BB%A3i+(Harilowji);%5BSYSTEM%5D+PLAYER%3A+SHADOW+MONARCH;ARISE+%E2%80%94+CODE+IN+THE+SHADOWS"
+      alt="Harilowji typing animation" />
+  </picture>
+
+  <!-- === TYPING ROLE === -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://readme-typing-svg.demolab.com?font=Geist+Mono&weight=500&size=15&duration=2500&pause=1000&color=00B4D8&center=true&vCenter=true&width=650&lines=Software+Engineering+Student+%40+FPTU+%7C+S-Rank+Hunter;AI+Agents+%26+Workflow+Automation+(LangGraph+%E2%80%A2+n8n);Full-Stack+Web+%26+Desktop+Builder+(React+%E2%80%A2+Tauri+%E2%80%A2+C%2B%2B)" />
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://readme-typing-svg.demolab.com?font=Geist+Mono&weight=500&size=15&duration=2500&pause=1000&color=0284C7&center=true&vCenter=true&width=650&lines=Software+Engineering+Student+%40+FPTU+%7C+S-Rank+Hunter;AI+Agents+%26+Workflow+Automation+(LangGraph+%E2%80%A2+n8n);Full-Stack+Web+%26+Desktop+Builder+(React+%E2%80%A2+Tauri+%E2%80%A2+C%2B%2B)" />
+    <img src="https://readme-typing-svg.demolab.com?font=Geist+Mono&weight=500&size=15&duration=2500&pause=1000&color=00B4D8&center=true&vCenter=true&width=650&lines=Software+Engineering+Student+%40+FPTU+%7C+S-Rank+Hunter;AI+Agents+%26+Workflow+Automation+(LangGraph+%E2%80%A2+n8n);Full-Stack+Web+%26+Desktop+Builder+(React+%E2%80%A2+Tauri+%E2%80%A2+C%2B%2B)"
+      alt="Role typing animation" />
+  </picture>
+
+  <br />
+
+  <!-- === SOCIAL & CONTACT BADGES === -->
+  <p align="center">
+    <a href="mailto:hloitran2007@gmail.com">
+      <img src="https://img.shields.io/badge/SYSTEM_MAIL-hloitran2007%40gmail.com-7B2CBF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" />
+    </a>
+    &nbsp;
+    <a href="https://codeforces.com/profile/Loi_shadow1412" target="_blank">
+      <img src="https://img.shields.io/badge/DUNGEON_RAID-Codeforces-00B4D8?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=0D1117" alt="Codeforces" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/Harilowji" target="_blank">
+      <img src="https://img.shields.io/badge/SHADOW_GUILD-Harilowji-9D4EDD?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="GitHub" />
+    </a>
+  </p>
 </div>
 
-# Hải Lợi (Harilowji)
+<br />
 
-Software Engineering student at FPT University in Vietnam. I build Windows desktop tools, offline-first web apps, and Chrome extensions, mostly around local AI workflows and Wallpaper Engine integration. Outside coursework, I solve competitive programming problems on Codeforces as [`Loi_shadow1412`](https://codeforces.com/profile/Loi_shadow1412).
+<!-- ===================================================================== -->
+<!--  SYSTEM STATUS WINDOW (ABOUT ME — ANDREW-VELOX TABLE LAYOUT)        -->
+<!-- ===================================================================== -->
 
-<p>
-  <a href="mailto:hloitran2007@gmail.com">
-    <img src="https://img.shields.io/badge/Email-hloitran2007%40gmail.com-1f2937?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://codeforces.com/profile/Loi_shadow1412">
-    <img src="https://img.shields.io/badge/Codeforces-Loi__shadow1412-1f2937?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces" />
-  </a>
-  <a href="https://github.com/Harilowji">
-    <img src="https://img.shields.io/badge/GitHub-Harilowji-1f2937?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+<div>
+  <h3>⚡ [SYSTEM NOTIFICATION] — PLAYER STATUS</h3>
+  <div>
+    <img align="right" alt="Sung Jin-Woo Shadow Render" src=".github/assets/sung_jin_woo_side.png" width="210" />
+  </div>
+
+| <p align="left">🕹️ **Player:** **Hải Lợi (Harilowji)** — *Class: Shadow Monarch of Code*</p> |
+| :--- |
+| 🏛️ **Guild / Academy:** Software Engineering Student @ [FPT University (FPTU)](https://uni.fpt.edu.vn) |
+| 🎯 **Main Quests:** AI Agents, Workflow Automation, Full-Stack Web & Desktop Tools |
+| ⚔️ **Active Skills Grinding:** `LangGraph` • `n8n` • `Tauri` • `Native C++ / C#` |
+| 🌌 **Shadow Army Projects:** [OmniQuiz](https://github.com/Harilowji/OmniQuiz) • [BinBox](https://github.com/Harilowji/BinBox) • [coursera-autopilot-pro](https://github.com/Harilowji/coursera-autopilot-pro) |
+| 🏆 **Daily Quest (Off-screen):** Football, Volleyball & cheering for **Manchester United** 🔴 |
+| 🎧 **Mana Recovery:** Anime, Lo-Fi beats & clean architecture |
+| 📍 **Region:** Vietnam 🇻🇳 |
+
+</div>
+
+<br clear="both" />
+<hr />
+
+<!-- ===================================================================== -->
+<!--  HUNTER ANALYTICS & METRICS (EXACT ANDREW-VELOX DASHBOARD LAYOUT)   -->
+<!-- ===================================================================== -->
+
+<img align="right" width="260" src=".github/assets/sung_jin_woo_cmp.png" alt="Sung Jin-Woo Cutout" />
+
+<p align="center">
+  <br /><br />
+  <!-- Shadow Visitors Counter (Shadow Monarch Purple Theme) -->
+  <img src="https://komarev.com/ghpvc/?username=Harilowji&color=7B2CBF&style=for-the-badge&label=SHADOW+VISITORS" alt="Shadow Visitors Counter" />
+  <br /><br />
+  <!-- GitHub Readme Stats (Generated to .github/assets/stats.svg via .github/workflows/grs.yml) -->
+  <img width="400px" src=".github/assets/stats.svg" alt="GitHub Stats" />
+  <br />
+  <!-- GitHub Streak Stats (Midnight-Purple theme like Andrew-Velox) -->
+  <img height="170" src="https://streak-stats.demolab.com?user=Harilowji&count_private=true&theme=midnight-purple&hide_border=true&background=0D1117&ring=A855F7&fire=00B4D8&currStreakLabel=A855F7" alt="GitHub Streak" />
+  <br />
+  <!-- Lowlighter Metrics Cards (Generated via .github/workflows/metrics.yml) -->
+  <img width="400px" src=".github/assets/metrics-stats.svg" alt="Metrics Overview" />
+  <img width="400px" src=".github/assets/metrics-repository.svg" alt="Featured Repositories Metrics" />
 </p>
 
-## Flagship projects
+<br clear="both" />
 
-| Project | Summary | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **[BinBox Studio](https://github.com/Harilowji/BinBox)** | Windows tiling workspace for working alongside AI coding agents. It puts WebGL terminals (`xterm.js` over Rust `portable-pty` with OSC 133/7 tracking), a built-in code editor, git diffs, a file explorer, and a local Ollama or cloud AI panel in one window. | Tauri v2, Rust, React 19, TypeScript, Tailwind CSS, Zustand, Win32 API | [Repo](https://github.com/Harilowji/BinBox) · [Releases (v0.2.6)](https://github.com/Harilowji/BinBox/releases/latest) |
-| **[OmniQuiz PRO](https://github.com/Harilowji/OmniQuiz)** | Offline-first computer-based testing and study PWA (`v2.5.0`) with Exam, Practice, and SM-2 Flashcard modes. It parses `.docx` (converting OMML math to KaTeX) and `.pdf` exams in Web Workers, hosts 6-digit PIN rooms on Supabase Realtime, and grades submissions server-side via Supabase RLS and RPC. | TypeScript, Vite, Dexie (IndexedDB), Supabase, KaTeX, PDF.js, Vitest | [Repo](https://github.com/Harilowji/OmniQuiz) · [Live Demo](https://omni-quiz-harilowji.vercel.app/) |
-| **[onthi-gplx](https://github.com/Harilowji/onthi-gplx)** | Vietnamese driver's license theory and mock exam app covering Category A/A1 (250-question bank) through B to D/E (600-question CSGT 2025 bank), with timed exams, critical-question drills, 95 QCVN 41:2024 road signs, and chapter accuracy charts. | React 18, TypeScript, Vite, Tailwind CSS, Zustand, Recharts | [Repo](https://github.com/Harilowji/onthi-gplx) · [Live Demo](https://harilowji.github.io/onthi-gplx/) |
-
-## Wallpaper Engine and glassmorphism
-
-Three Windows tools that pull active Wallpaper Engine backgrounds (video, web, and scene items) into desktop apps and Chrome, avoiding live CSS blur and binary patching.
-
-| Project | Summary | Stack |
-| :--- | :--- | :--- |
-| **[antigravity-we-sync](https://github.com/Harilowji/antigravity-we-sync)** | Native sidecar and Chrome DevTools Protocol theme engine for Google Antigravity and Codex App. It pre-bakes frosted glass strips on an offscreen canvas (`Zero Live Blur`), streams Workshop videos over HTTP `206` range requests, and keeps the embedded split browser clear without modifying `app.asar`. | Node.js, CDP, Python, Canvas |
-| **[spotify-wallpaper-engine-sync](https://github.com/Harilowji/spotify-wallpaper-engine-sync)** | Spicetify transparency suite (`v3.1.1`) backed by a local HTTP range server and an on-the-fly FFmpeg VP8 transcoder. It syncs Wallpaper Engine or Windows desktop wallpapers into Spotify, runs a 60 FPS canvas audio visualizer, and locks Spotify's updater folder via ACLs. | JavaScript, CSS, Node.js, PowerShell, FFmpeg, Spicetify |
-| **[anime-we-new-tab](https://github.com/Harilowji/anime-we-new-tab)** | Chrome MV3 frosted-glass New Tab backed by a zero-dependency local Wallpaper Engine bridge, paired with PowerShell Windhawk presets for a transparent Windows 11 taskbar and an Acrylic Chrome titlebar. | Chrome MV3, Vanilla ESM, CSS `@layer`, PowerShell, Windhawk |
-
-## Browser and study utilities
-
-Chrome Manifest V3 extensions I built for university coursework and study archiving.
-
-| Extension | What it does |
-| :--- | :--- |
-| **[gslides-pdf-exporter](https://github.com/Harilowji/gslides-pdf-exporter)** | Unrolls Google Slides' virtual filmstrip and captures rendered 16:9 stages into a local `jsPDF` document with a live progress HUD, including view-only decks. |
-| **[coursera-autopilot-pro](https://github.com/Harilowji/coursera-autopilot-pro)** | Coursework helper (`v2.4`) with jittered completion pacing, missing-item scanning, batched LLM quiz solving (Gemini, Groq, OpenAI, or zero-key prompt export), and one-click FAP certificate verify-link extraction. |
-| **[anscribe-studocu](https://github.com/Harilowji/anscribe-studocu)** | Hydrates lazy-loaded Studocu pages locally into selectable vector PDFs, with optional Gemini or Groq summaries and practice quizzes (`v2.3.0`). |
-| **[fuflex-fe-downloader](https://github.com/Harilowji/fuflex-fe-downloader)** | Scrolls FUFLEX exam image galleries until every question image decodes, then bundles them offline into a ZIP (`JSZip`) or aspect-fitted PDF (`jsPDF`). |
-
-## Tech stack
-
-| Area | Technologies |
-| :--- | :--- |
-| Languages | C++, Rust, TypeScript, JavaScript, Python, PowerShell |
-| Frontend and desktop | React, Tauri v2, Vite, Tailwind CSS, Zustand, Chrome Extensions (MV3) |
-| Data and backend | Supabase (Postgres, RLS, RPC, Realtime), IndexedDB (Dexie), Node.js, Flask |
-| Local AI and media | Ollama, Vosk offline STT, FFmpeg, Chrome DevTools Protocol |
-
-## Activity
-
+<!-- Full-Width Activity Graph (High-Contrast / Shadow Monarch Theme) -->
 <div align="center">
-  <img width="440" src=".github/assets/stats.svg" alt="GitHub Stats" />
-  <br /><br />
   <a href="https://github.com/Harilowji">
     <img width="100%" src=".github/assets/profile-activity-graph.svg" alt="GitHub Activity Graph" />
   </a>
-  <br /><br />
+</div>
+
+<br />
+
+<!-- ===================================================================== -->
+<!--  SHADOW EXTRACTION: CONTRIBUTION GRID SNAKE                         -->
+<!-- ===================================================================== -->
+
+<div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harilowji/Harilowji/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Harilowji/Harilowji/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/Harilowji/Harilowji/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Harilowji/Harilowji/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
 </div>
+
+<br />
+
+<!-- ===================================================================== -->
+<!--  SHADOW ARSENAL: LANGUAGES - FRAMEWORKS - TOOLS                     -->
+<!-- (Exact Andrew-Velox 96px Animated Techstack + Skillicons Grid)        -->
+<!-- ===================================================================== -->
+
+<h2 align="center">⚔️ Languages - Frameworks - Tools ⚔️</h2>
+<br />
+
+<table align="center">
+  <tr>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=cpp" width="40" height="40" alt="C++" />
+      <br /><sub><b>C++</b></sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=c" width="40" height="40" alt="C" />
+      <br /><sub><b>C</b></sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=cs" width="40" height="40" alt="C#" />
+      <br /><sub><b>C#</b></sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=py" width="40" height="40" alt="Python" />
+      <br /><sub><b>Python</b></sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=java" width="40" height="40" alt="Java" />
+      <br /><sub><b>Java</b></sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=js" width="40" height="40" alt="JavaScript" />
+      <br /><sub><b>JavaScript</b></sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=ts" width="40" height="40" alt="TypeScript" />
+      <br /><sub><b>TypeScript</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=react" width="40" height="40" alt="React" />
+      <br /><sub><b>React</b></sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=nodejs" width="40" height="40" alt="Node.js" />
+      <br /><sub><b>Node.js</b></sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=tauri" width="40" height="40" alt="Tauri" />
+      <br /><sub><b>Tauri</b></sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=electron" width="40" height="40" alt="Electron" />
+      <br /><sub><b>Electron</b></sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=tailwind" width="40" height="40" alt="Tailwind CSS" />
+      <br /><sub><b>Tailwind</b></sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=mysql" width="40" height="40" alt="MySQL" />
+      <br /><sub><b>MySQL</b></sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=docker" width="40" height="40" alt="Docker" />
+      <br /><sub><b>Docker</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=git" width="40" height="40" alt="Git" />
+      <br /><sub><b>Git</b></sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=github" width="40" height="40" alt="GitHub" />
+      <br /><sub><b>GitHub</b></sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=vscode" width="40" height="40" alt="VS Code" />
+      <br /><sub><b>VS Code</b></sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=linux" width="40" height="40" alt="Linux" />
+      <br /><sub><b>Linux</b></sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=html" width="40" height="40" alt="HTML5" />
+      <br /><sub><b>HTML5</b></sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=css" width="40" height="40" alt="CSS3" />
+      <br /><sub><b>CSS3</b></sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=bots" width="40" height="40" alt="AI Agents" />
+      <br /><sub><b>AI Agents</b></sub>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<!-- ===================================================================== -->
+<!--  COMPETITIVE PROGRAMMING / DUNGEON RAIDS (CODEFORCES STATS)         -->
+<!-- ===================================================================== -->
+
+<div align="center">
+  <h2 align="center">⚔️ Competitive Programming & Dungeon Raids ⚔️</h2>
+  <br />
+  <a href="https://codeforces.com/profile/Loi_shadow1412" target="_blank">
+    <img src="https://codeforces-stats-vlx.vercel.app/api/card?username=Loi_shadow1412&v2&theme=dark" alt="Loi_shadow1412 Codeforces Stats" />
+  </a>
+</div>
+
+<br />
+<hr />
+
+<!-- ===================================================================== -->
+<!--  FOOTER                                                             -->
+<!-- ===================================================================== -->
+
+<h4 align="center">
+  "ARISE." — Crafted in the Shadows with <img src="https://media.giphy.com/media/LpDmM2wSt6Hm5fKJVa/giphy.gif" width="22" height="22" alt="Shadow Flame" /> by <a href="https://github.com/Harilowji">Harilowji (Hải Lợi)</a>
+</h4>
