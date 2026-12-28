@@ -59,28 +59,33 @@
 <br />
 
 <!-- ===================================================================== -->
-<!--  SYSTEM STATUS WINDOW (ABOUT ME — ANDREW-VELOX TABLE LAYOUT)        -->
+<!--  SYSTEM STATUS WINDOW (ABOUT ME — 2-COLUMN TABLE LAYOUT)            -->
 <!-- ===================================================================== -->
 
 <div>
   <h3>⚡ [SYSTEM NOTIFICATION] — PLAYER STATUS</h3>
-  <div>
-    <img align="right" alt="Sung Jin-Woo Shadow Render" src=".github/assets/sung_jin_woo_side.png" width="210" />
-  </div>
-
-| <p align="left">🕹️ **Player:** **Hải Lợi (Harilowji)** — *Class: Shadow Monarch of Code*</p> |
-| :--- |
-| 🏛️ **Guild / Academy:** Software Engineering Student @ [FPT University (FPTU)](https://uni.fpt.edu.vn) |
-| 🎯 **Main Quests:** AI Agents, Workflow Automation, Full-Stack Web & Desktop Tools |
-| ⚔️ **Active Skills Grinding:** `LangGraph` • `n8n` • `Tauri` • `Native C++ / C#` |
-| 🌌 **Shadow Army Projects:** [OmniQuiz](https://github.com/Harilowji/OmniQuiz) • [BinBox](https://github.com/Harilowji/BinBox) • [coursera-autopilot-pro](https://github.com/Harilowji/coursera-autopilot-pro) |
-| 🏆 **Daily Quest (Off-screen):** Football, Volleyball & cheering for **Manchester United** 🔴 |
-| 🎧 **Mana Recovery:** Anime, Lo-Fi beats & clean architecture |
-| 📍 **Region:** Vietnam 🇻🇳 |
-
+  <table>
+    <tr>
+      <td valign="top">
+        <p align="left">🕹️ <b>Player:</b> <b>Hải Lợi (Harilowji)</b> — <i>Class: Shadow Monarch of Code</i></p>
+        <hr />
+        <p align="left">
+          🏛️ <b>Guild / Academy:</b> Software Engineering Student @ <a href="https://uni.fpt.edu.vn">FPT University (FPTU)</a><br />
+          🎯 <b>Main Quests:</b> AI Agents, Workflow Automation, Full-Stack Web &amp; Desktop Tools<br />
+          ⚔️ <b>Active Skills Grinding:</b> <code>LangGraph</code> • <code>n8n</code> • <code>Tauri</code> • <code>Native C++ / C#</code><br />
+          🌌 <b>Shadow Army Projects:</b> <a href="https://github.com/Harilowji/OmniQuiz">OmniQuiz</a> • <a href="https://github.com/Harilowji/BinBox">BinBox</a> • <a href="https://github.com/Harilowji/coursera-autopilot-pro">coursera-autopilot-pro</a><br />
+          🏆 <b>Daily Quest (Off-screen):</b> Football, Volleyball &amp; cheering for <b>Manchester United</b> 🔴<br />
+          🎧 <b>Mana Recovery:</b> Anime, Lo-Fi beats &amp; clean architecture<br />
+          📍 <b>Region:</b> Vietnam 🇻🇳
+        </p>
+      </td>
+      <td align="center" valign="middle" width="220">
+        <img alt="Sung Jin-Woo Shadow Render" src=".github/assets/sung_jin_woo_side.png" width="210" />
+      </td>
+    </tr>
+  </table>
 </div>
 
-<br clear="both" />
 <hr />
 
 <!-- ===================================================================== -->
