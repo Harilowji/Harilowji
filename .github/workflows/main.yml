@@ -2,10 +2,15 @@ name: generate animation
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    # Run 3x daily, offset 35m after 02:00 / 08:00 / 14:00 UTC to avoid peak cron contention
+    - cron: "35 2,8,14 * * *"
   workflow_dispatch:
   push:
     branches: [main, master]
+
+concurrency:
+  group: snake-output
+  cancel-in-progress: true
 
 jobs:
   generate:

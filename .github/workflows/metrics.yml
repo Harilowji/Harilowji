@@ -2,14 +2,20 @@ name: Metrics
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    # Staggered daily off midnight UTC peak
+    - cron: "45 4 * * *"
   workflow_dispatch:
   push:
     branches: [main]
 
+concurrency:
+  group: github-profile-main-commit
+  cancel-in-progress: false
+
 jobs:
   github-metrics:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     permissions:
       contents: write
     steps:
