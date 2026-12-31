@@ -245,9 +245,26 @@
 <div align="center">
   <h2 align="center">⚔️ Competitive Programming & Dungeon Raids ⚔️</h2>
   <br />
-  <a href="https://codeforces.com/profile/Loi_shadow1412" target="_blank">
-    <img src="https://codeforces-stats-vlx.vercel.app/api/card?username=Loi_shadow1412&v2&theme=dark" alt="Loi_shadow1412 Codeforces Stats" />
-  </a>
+    <table>
+    <tr>
+      <td align="center" width="180">
+        <a href="https://codeforces.com/profile/Loi_shadow1412" target="_blank">
+          <img src=".github/assets/cf_avatar.jpg" width="120" alt="Loi_shadow1412 Avatar" />
+        </a>
+        <br />
+        <a href="https://codeforces.com/profile/Loi_shadow1412" target="_blank">
+          <b>Loi_shadow1412</b>
+        </a>
+        <br />
+        <img src="https://codeforces-stats-vlx.vercel.app/api/badge?username=Loi_shadow1412&theme=highcontrast" alt="Codeforces Rank" />
+      </td>
+      <td align="center">
+        <a href="https://codeforces.com/profile/Loi_shadow1412" target="_blank">
+          <img src="https://codeforces-stats-vlx.vercel.app/api/graph?username=Loi_shadow1412&theme=highcontrast" height="190" alt="Loi_shadow1412 Codeforces Rating Graph" />
+        </a>
+      </td>
+    </tr>
+  </table>
 </div>
 
 <br />
