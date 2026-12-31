@@ -245,8 +245,8 @@
 <div align="center">
   <h2 align="center">⚔️ Competitive Programming & Dungeon Raids ⚔️</h2>
   <br />
-      <a href="https://codeforces.com/profile/Loi_shadow1412" target="_blank">
-    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=Loi_shadow1412&theme=dark" alt="Loi_shadow1412 Codeforces Stats" />
+        <a href="https://codeforces.com/profile/Loi_shadow1412" target="_blank">
+    <img src=".github/assets/codeforces-card.svg" alt="Loi_shadow1412 Codeforces Stats" />
   </a>
 </div>
 
